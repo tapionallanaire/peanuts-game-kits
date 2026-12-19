@@ -1,0 +1,1753 @@
+schema = "peanuts-kit-index/1"
+
+[[kits]]
+title_id = "0100000000010000"
+kit_version = "1.2.1"
+sha256 = "ef6b870bd857babdfb8cba975f93f6bb62cc52add858bcd3eb5da3788911bad3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100000011D90000"
+kit_version = "1.3.3"
+sha256 = "321b3489f8bd8dad7dbcef1e9ad0eb3737e5da8102732b6724c43edf185d2d83"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010003F003A34000"
+kit_version = "1.0.2"
+sha256 = "a3256ea513edd02ca3f497fc5c50286a5cb8d392698740905e1515531269281c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010005501E68C000"
+kit_version = "1.0.0"
+sha256 = "eadc05a9460eddf5d1a9247068e3ca758a07980d3e800ff7d8c2f913de1deacb"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010006E0230AC000"
+kit_version = "1.0.0"
+sha256 = "c015f0219893c7d34304d317776e0478c24e569a8f90d6c66e0926eecbe705e7"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010008301AA96000"
+kit_version = "1.0.1"
+sha256 = "e39e9cf7a09ee452baf9bbae31f71de587997404868cb88f325d11fca9df8f27"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010008C00B2F2000"
+kit_version = "1.0.1"
+sha256 = "3cd3d190e1be0688eb9524e813b22dca8290858c32f6bb0845e260b4d9a4d721"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01000A10041EA000"
+kit_version = "1.0.0"
+sha256 = "f70572a2b750647a7fdd9d6f8e255c0b605945d2cd1e2c6da5717e9b8909730f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01000EA014150000"
+kit_version = "1.0.1"
+sha256 = "f30fdeeb4142227d24776ba94b5313713002aaeb43261a4eb428daf990322956"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010012101468C000"
+kit_version = "1.0.4"
+sha256 = "86cc6df93e772846b993e730786bd909a1006f1ad6ce9978ece641759d676cfd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010012301932A000"
+kit_version = "1.0.1"
+sha256 = "52b033fc866423d20afff41fa0c6e5f5c012fb129d82cad5c7b5d93a406cd503"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010013C00E930000"
+kit_version = "1.2.0"
+sha256 = "ee1a89b5cea1e3fba915fd85b5b7018cfc1e04a56384b75fa69db09f1a775854"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100149019460000"
+kit_version = "1.0.1"
+sha256 = "8cd57ac982b7a730041672cf42f4c857c01e24833822f3503761c5e1d147e2ef"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010014C011146000"
+kit_version = "1.0.0"
+sha256 = "e4d31ec42d07bcc5ac8885122b0cf01dcd59857b16f9e3d6f41e1cf530072c90"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010014E00DB56000"
+kit_version = "1.0.0"
+sha256 = "e9abafb9b2698b9a27c297f6087e00c0bcd6ee00c98fe7e4bc46ade22e03a189"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010015100B514000"
+kit_version = "2.2.1"
+sha256 = "96e65538d1341f50390ae93bed4dc2690c7ae5f973de559899d0b03202f22408"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100152000022000"
+kit_version = "1.4.0"
+sha256 = "23007b0aaa436f9bd739ea721b3c6842dbdc8c479858588ed34e52dcbb774590"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010016100A186000"
+kit_version = "1.0.0"
+sha256 = "405703ed6fb5fe5ca3704b172c5475707805ab8e8bf19abaa9f9598aaca833be"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100187003A36000"
+kit_version = "1.0.2"
+sha256 = "80f2f99133c136c1998d4f3636a4ebdb7e0ec49d1790bd4ab71ae017dad5e32e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100189018E56000"
+kit_version = "1.0.1"
+sha256 = "7f0287f6e4790d17d65c79469c03e4d3b14df9fb1453f544780d7033065f0791"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010018E011D92000"
+kit_version = "1.2.3"
+sha256 = "664862ede5be9b15b9ae3d8fbdbdc1fa2b2b9bb85a50856016c9536a54cd0db5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100199023B2E000"
+kit_version = "1.0.0"
+sha256 = "f37f511496260940d3d0251ab6de63cbc52c5dca4024e502b7a6a458fdeab0d9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010019A01E2F2000"
+kit_version = "1.0.0"
+sha256 = "b1c344d38b8b9af15a68896e2026edcf7503faa593fa43c5dcf9fede35bcf466"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01001B300B9BE000"
+kit_version = "1.1.2"
+sha256 = "011fe3d80ba27106195798eb78bf08a2e1de3f4920b0b07232e42940cdb882d5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01001BB01E8E2000"
+kit_version = "1.0.1"
+sha256 = "552dcf08209824e46150ce422c40e674157560b8ade64e5abfee4c1832aa37d8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01001E9023920000"
+kit_version = "1.0.0"
+sha256 = "5e93e1a71b03488c468ed11ab0af6b3f8b0257bc1543cee1d3d97c455c3499c1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01001F5010DFA000"
+kit_version = "1.2.2"
+sha256 = "6fd7535dbc57270af2d86c8931d00f0de1302a943106a3f6e2e46e2adfd62b43"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010020400E1C2000"
+kit_version = "1.0.0"
+sha256 = "ceda7b1754ae2f3a085180073c2cf208c5c215e39ed847d71adc19308d4d40a1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010020D01AD24000"
+kit_version = "1.0.0"
+sha256 = "02c2f2a203ccb01e0fa9c74bebc81017defe1df684a822611bf63cd9878ad5f8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100210019428000"
+kit_version = "1.0.0"
+sha256 = "957cc468c8053c743b8114eb33b1782ea7485721980876d038c47a27830138bd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100217023F6C000"
+kit_version = "1.0.0"
+sha256 = "1d6b5abe021e78dab5cbb4d3ce5ccc93357d525109acf1e7927a0ac9f2e14f64"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010021A0197BA000"
+kit_version = "1.0.1"
+sha256 = "fb7727e956dd6a9db6973dce0fbb5d407a4995da145b6178672b9aa8586ed88f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010021C000B6A000"
+kit_version = "1.0.1"
+sha256 = "916657e7e96d465faca426b3814de6bfb176d525dece9a4b5deacfab9a849d1b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100254027E50000"
+kit_version = "1.0.0"
+sha256 = "adf002721156cbc15bc3b334a8c47b50697441cf276abdc6fa55cbec7835f0b0"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010025901432A000"
+kit_version = "1.0.1"
+sha256 = "70eac3c31929e27c46397017003fc2bf7c0afd38b277b0562109d2da370dd8f1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100276009872000"
+kit_version = "1.0.1"
+sha256 = "dc333d2275238f9a80527a26e7c8a67cd138ad068288b0c957e57a44244476a0"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010027F017B12000"
+kit_version = "1.0.0"
+sha256 = "84d523a7162fb135d93153e8c00e3c5270a0a18ffb5ee607d7e5cc2772327d0c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010028600EBDA000"
+kit_version = "1.0.2"
+sha256 = "6cabbded209601d229e84e0bf263a07c6bde83ace6dea79a075996dc96b1d586"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010029200B6AA000"
+kit_version = "1.0.0"
+sha256 = "dd139fcdab4b60184054b7195a2d3d43549819a1f7165cd06d65b501dafb6dfe"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010029B0118E8000"
+kit_version = "1.0.0"
+sha256 = "bef3880d9f9233f04e761955c3d6d7eae0897763972e653b59029ee81754fe18"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010029B018432000"
+kit_version = "1.0.0"
+sha256 = "6cf02169f97857c5946ac685d6a76dd617918308eb420f228385292a77bf5f52"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002A000CD48000"
+kit_version = "1.0.1"
+sha256 = "c9d75238f90e781f941ae1d51fe3802e9cf5593d1cd5a6e279f9b76d348b263f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002B00111A2000"
+kit_version = "1.1.0"
+sha256 = "09a10728bf8afe2b1660f3ceaf036559c3b9eb5affad5c582c350cd6deb012c3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002B30028F6000"
+kit_version = "1.0.0"
+sha256 = "71f2abca8df2f73e11101677b87948c1d2c096c823fda4a7e24660afc427bfc6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002C9022770000"
+kit_version = "1.1.1"
+sha256 = "58ef9c6be3076cd33d22f66547dadb42e794a35f24aa74607186348a5ac086dd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002CD00A51C000"
+kit_version = "1.0.0"
+sha256 = "d50cfad1f3894c8970ae1e3b91c93a7ff70761428bcfe199d4db42a621a7258e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002CE017D26000"
+kit_version = "1.0.1"
+sha256 = "8df35e9c47580090de5db7019520bccfd4b32ce7c5112a08efdd7c0a3172db9c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002DA013484000"
+kit_version = "1.2.2"
+sha256 = "bd5b8ce0000bf4f2888a7bf68aacd5f19185122aa1026b174869643cd3bd31a8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002E7016C46000"
+kit_version = "1.0.2"
+sha256 = "1b89868285e8dfe077744e25300df9922bc1df1e3069572b93eab245e0a19c66"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01002EF01A316000"
+kit_version = "1.0.0"
+sha256 = "391c2530dbf102f7d98644b80fe542a60c24f24c880bfb1a53a8722e4a7102a1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100300012F2A000"
+kit_version = "1.0.2"
+sha256 = "7c20d303b6cc6dfdf6c7128a8ebdf220dc6e720ec4db0b3bf27ddea9bdda7946"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100309016E7A000"
+kit_version = "1.0.0"
+sha256 = "e739a7728c0e7c819ccf5addc449acf0b801f1632d34862c7529dd3821405b2a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100317013770000"
+kit_version = "1.0.0"
+sha256 = "966c470fd9cea649a4bb84f80a1079dd88c4614d8ea1413a13b725be50c1c581"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010031F019294000"
+kit_version = "1.0.0"
+sha256 = "bac9663eec3a8b3d75fb0b5b6bcd19fe1ff4421f02a3fdd9bd2fb4754316673c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010032B01C6F2000"
+kit_version = "1.0.1"
+sha256 = "64484a64117ab6212a5f34a3400739f857abc1e9db0bcc8aa3e2e85c2d72f37e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010032E00E6E2000"
+kit_version = "1.0.0"
+sha256 = "23bf2b3655f20ac7c6f81b018b1e35e6865b1ea3ae48cfbab7f9b2891bc125c5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100346017304000"
+kit_version = "1.0.0"
+sha256 = "6a68da690004fba314754cc8b134aa84269ee6b1160a344a1beb01b406617b92"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010035F022078000"
+kit_version = "1.2.1"
+sha256 = "8de55e8fea1b866b60f133faff554badc21a0ac1de3e6b54fd6a56f20639cb9d"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010036E00FB20000"
+kit_version = "1.0.0"
+sha256 = "4ac346d0b63c4d325708f4a83e680bf8d75276d6c8547dfff19cd331c6eff7b8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010038600B27E000"
+kit_version = "1.0.0"
+sha256 = "d087257fc92905f6a227f631132c4106e702d170629a9f448d87762a59c4039c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010038B015560000"
+kit_version = "1.0.0"
+sha256 = "2e9ebeafcce5265ff2302df14cbf87b4d8a4f39ef152ef55ef7afeac767b5cd6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003B7023A12000"
+kit_version = "1.0.0"
+sha256 = "7d23b8e9c0daf1d74e680e47392c130c99949ec7d835021832cb388fc7426a6b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003D100E9C6000"
+kit_version = "1.0.2"
+sha256 = "a4b2a1c004e5f3b82834a7d3c9c1312d83ec691a9e937f748be5ff6edc4e5fb9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003D200BAA2000"
+kit_version = "1.0.1"
+sha256 = "8c24e358a9b877796a72dbec6cbb0a91455bfe914c8451c57e015229eb6586ec"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003DC0144B6000"
+kit_version = "1.1.0"
+sha256 = "be387d4b0d4329b8a0560792dc5c89b37f3320a3183ccc268b1d176c6b93f607"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003E601E324000"
+kit_version = "1.2.2"
+sha256 = "8b791fb5c119a89a31dd22b68644cf585edabe6e92e197d5470b1182ff662047"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003F00163CE000"
+kit_version = "1.0.0"
+sha256 = "e1f8240d4cd6ea51c58fbc36b19f64cf691ebdc9457da302a17e398e321fb23f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01003FC01670C000"
+kit_version = "1.0.1"
+sha256 = "2ba61c2b9fd1fa3b2f605bab3b3cd1e44c3b943bfc7a1242beb9610e63a2a2bc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010040801A4C8000"
+kit_version = "1.0.0"
+sha256 = "44ee7e56a9382a129d78893706684925e2c281f7a4a4f99ebd6a2326713bb95a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010040C01D248000"
+kit_version = "1.0.0"
+sha256 = "bea3e8f27d68698e7cb4c1d851a072382f8d56f9c092027503e5575cb931e6e9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100429011144000"
+kit_version = "1.0.0"
+sha256 = "53681ea50d08613e569886cc5508136b41cd42e1a97be27a419894ea79fa3461"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010043B013C5C000"
+kit_version = "1.0.0"
+sha256 = "bc3d72b38ba45dbb96a7340db85e93c23f56332800b53a65e6e5df3daf04e281"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100453019AA8000"
+kit_version = "1.1.3"
+sha256 = "ca796b800de176dec136eef914036a67d70a43cd390570a25a45973c7f82eb35"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010045C014650000"
+kit_version = "1.0.0"
+sha256 = "e5e9c1a226058c1464cd6dc52510f81ffa72bbf2d5dabe717dccbc5f98c817e3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010047000E9AA000"
+kit_version = "1.0.0"
+sha256 = "930e27391c8e1c4c2da4f2a8c963dffe5378db6377fda5f146a0545c53602f73"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004A4010FEA000"
+kit_version = "1.0.3"
+sha256 = "91e2b398ad3fdad5f0508c1ff8761c15d8dc79be2550f23169958c5bec37b8cf"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004AB00A260000"
+kit_version = "1.0.0"
+sha256 = "f7cc39befabf154bd38202542fbeb79a2573b45ae3adb1b5ebfb7d1850323711"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004B10157F2000"
+kit_version = "1.0.0"
+sha256 = "ca74fd4076b3a1ba981cdfdde0541a0fd75a0a14f9c2ebe4ea76abfd0859a023"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004BC0166CC000"
+kit_version = "1.0.2"
+sha256 = "ea96aa3110c5e879ee8a02bc30bcaa0cf4efbf1622f648eaa26bba78d7fbf20a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004BD017080000"
+kit_version = "1.0.0"
+sha256 = "f85887841bc8208a99bf1b6b1222309d4db8b52c07ffc34297c16f7ac039aeeb"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01004D300C5AE000"
+kit_version = "1.2.3"
+sha256 = "2a947107934c17cbe7f649706584b12290101a7d84d2d7cc87140a5d221d099a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010051701FB46000"
+kit_version = "1.0.0"
+sha256 = "c2e873da03fe78befac20eaca1062ffa0d530f85dc8a96e5f4a2338b83a37e7a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010051C0134F8000"
+kit_version = "1.0.4"
+sha256 = "16560723e6ea11db7b3b575bfc4afbf3c61cf47c8dc8bd51f45f45a1ff10c211"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010051F0207B2000"
+kit_version = "1.2.4"
+sha256 = "e1b90bb7e7d1afc9bb9ddcd5f9bf8b3a8e223894482713ae7ed4d365166eedc8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005270232F2000"
+kit_version = "1.2.1"
+sha256 = "7fdf01224295c5d7cfefbfa800dfe0faf5fbb7df0f25e791b83e89938d7036df"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100535012974000"
+kit_version = "1.0.1"
+sha256 = "e7365ad18d92237f401a859dba4cd803dc9cd4f0ff5f7d621c86d1782416c928"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010054B01AD92000"
+kit_version = "1.0.0"
+sha256 = "640586eeb6565ac512957619c72cfba1a36a3bfa34a79976c839a700620ac08f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010055D009F78000"
+kit_version = "1.2.5"
+sha256 = "d562daf0fa3f11e717e801e2435894abd416dd9afb494d7ee3258e37f7afc374"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100563010E0C000"
+kit_version = "1.0.1"
+sha256 = "c6fc970b6c264e27304d3c2704f903c365003a9d7283972c06b41af1e23d9868"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010056B015FE8000"
+kit_version = "1.0.0"
+sha256 = "9209cc5372c41a03a2e7055ca0b22f0dd8320102bccc46402b9c5a1958827012"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010057D006492000"
+kit_version = "1.1.5"
+sha256 = "6c6d2ba929df0bd5bc686673b5f4a28de45d6e4c19bf5fe1b3f0e8a2e7789320"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100599012F08000"
+kit_version = "1.0.0"
+sha256 = "39c8242f1dfd12d0577461790f9dbd0022dbebde34f66da127e05e2252542a41"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005A20190A6000"
+kit_version = "1.1.1"
+sha256 = "5078b89141420c9aa64825102a2e7c25772653ad877510835b84c2714894dc97"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005CA01580E000"
+kit_version = "1.3.3"
+sha256 = "424e76931e4c9cd757be397acd80697188f9a7f7c829722d28c23a6711bf0d35"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005E9023A14000"
+kit_version = "1.0.0"
+sha256 = "dc09bfa28e658a0a16138ad62237349969af1b849917185235ed836660873cbb"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005EA01C0FC000"
+kit_version = "1.0.0"
+sha256 = "4bac2c98c702d62e20fd823a6014d2877cfc3723149e1082ddf5a3313e222bba"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01005EA01C0FC001"
+kit_version = "1.0.0"
+sha256 = "c280e5f6b01a37877b85843e2161049f03502d1ae9d17962f5f73580c95a5bf3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006000040C2000"
+kit_version = "1.0.4"
+sha256 = "dc99b5bb0b8c0b4ccb71e1204600522ad9c605f20fe30245513b73e6724adbe5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100606026F12000"
+kit_version = "1.3.2"
+sha256 = "23689f7ceb4e97cee54db82cd9f5e35fa58271df204317e325e63aaba9e44864"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010060A00B53C000"
+kit_version = "1.0.1"
+sha256 = "257d2783e69b2a6b9bf37beed1267fc057726099e963c779e0c33fd8725e2514"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010061D00DB74000"
+kit_version = "1.0.0"
+sha256 = "69a26ef4bce1278ff33ce75be19c546e2e05b14c71625665476675a84f48a1ab"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100620012D6E000"
+kit_version = "1.0.0"
+sha256 = "ca737d602b53f2d42e6d1f60e794683215f1a4cc4890f5c2b009de5075a45b13"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010062B01525C000"
+kit_version = "1.0.0"
+sha256 = "3df91d7b7c5ebdc40021c644c39a25814c8b528b0f0246f769d00e5da56eecdc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010062E01FE0C000"
+kit_version = "1.0.3"
+sha256 = "6633bb51601e282cffa168978699be76fad2f2bf75b7a26f7d42079548865e03"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100633007D48000"
+kit_version = "1.0.1"
+sha256 = "b813023411ace028ae97d85c1128c2d5b92a8ea6ff0bd7e94e16b43eadbbe456"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010063301BD50000"
+kit_version = "1.0.0"
+sha256 = "6b40dc2e96194d625cd674205cd4308f12d77971d66f73b34c87097656184de5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100646009FBE000"
+kit_version = "1.0.1"
+sha256 = "52415ccb1b8703005f96f84669ca8f18ba99e8d36bace0c3af7b2d91bfde8e38"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010064800F66A000"
+kit_version = "1.0.0"
+sha256 = "d5d184dc2c72d2ebcda46a9097d11d5a09a1e2e137de72124f4643996c203cc4"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010065301A2E0000"
+kit_version = "1.0.3"
+sha256 = "0702646f2c1bd1779a6f2ecfa7f025f6694c60131ba84f1094b5eb6b4c4d4742"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010067300059A000"
+kit_version = "1.0.0"
+sha256 = "774e041285c23a24f360fbb5ed16957a217cd18689dddbb8d83e9a8f63252862"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010069401ADB8000"
+kit_version = "1.1.2"
+sha256 = "5350362b8ebcccdc606fabc65ac26d52c2b9c2f1fcf800fb5b462f65494acb6e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100698009C6E000"
+kit_version = "1.0.0"
+sha256 = "fa7199eee4f5bfa0538e39c7ee11979a6d1270386721ac4f01a968abb80be811"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010069C01AB82000"
+kit_version = "1.0.1"
+sha256 = "275ec1cd7419c08b6a2d3b314a9f51d0e0a6909bdb77f39d4b0aaed98511220a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006A800016E000"
+kit_version = "1.0.1"
+sha256 = "142000ecc99d7509f110e96b8692d62a7614b6648f46ad5c70eea024ff241365"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006AE02236C000"
+kit_version = "1.0.2"
+sha256 = "46bbbb3cb7a4628b3c384ffdb0c1a2b5a6057f3e6750facb570c95f53d970381"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006B1011B9E000"
+kit_version = "1.0.0"
+sha256 = "e3f2d12165edd0de3191789d7f4ea99e81a3ef96a1a0237440cf78d27b4f6482"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006B601380E000"
+kit_version = "1.1.2"
+sha256 = "406ff1462e4d5bec01a5fbbd7ffa3d83251639b38baf51cfa60ded6d169c10ce"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006BB00C6F0000"
+kit_version = "1.2.4"
+sha256 = "8069821e2fcd486a3c15f0f816a138f7d2b6df728512a719f293b4052c9e0bda"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006C300E9F0000"
+kit_version = "1.0.1"
+sha256 = "1c7f59c53248cf41af64cc56cfe65849868fc843ccc0ff9320ef9c9e58927d23"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006C5012DCE000"
+kit_version = "1.0.0"
+sha256 = "b24d49f439e15d1707e2b13a70390ab55a1d4b51d659702714c5a0a9ef3b480a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006C5015E84000"
+kit_version = "1.0.0"
+sha256 = "a7d3c605c0b898ba9b08328aee3dd0b17212d74ac4cc01f874041e6759165c7a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006C7021024000"
+kit_version = "1.0.1"
+sha256 = "1da0f55fc9bce7d900ef8d3d6ea2b7b73d57a92ef67ddf5771788de0928295ef"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006D0017F7A000"
+kit_version = "1.1.0"
+sha256 = "ae6eb606029a26d1c2a295785a7f789808dfe3b4db2cff75f46e94d3553b29f7"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006F600FFC8000"
+kit_version = "1.0.3"
+sha256 = "6346958a26f638a4a89b4b04165266f51b41ef2f7c86ed5569851fa1a68a8876"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006F8002326000"
+kit_version = "1.1.3"
+sha256 = "f74c9e1eefc0d2dd41184e8c496b1944498f3beedd10de1d9317bf2c9f8d1090"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01006FE013472000"
+kit_version = "1.0.0"
+sha256 = "38fc3151a181c6b95047b7c4a941dffb723308f6f6866104ba743964e21dabfd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100713016CCC000"
+kit_version = "1.0.1"
+sha256 = "87b8948fa3dbb52b1efffa0c9fbaa649a2dea5fa11287d50b4f34dfa094c1e60"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007300020FA000"
+kit_version = "1.1.2"
+sha256 = "49dff16ffed9e36836c74ddc7b03713b265e346533df40f5ef3dd03c16666682"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010073401175E000"
+kit_version = "1.0.0"
+sha256 = "bf2c7a4e96cc18471defa55b3927c993dc4f595cd544095a80258ea62054afe4"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010073700E412000"
+kit_version = "1.0.1"
+sha256 = "bb71ad4ba0600087a0d42c4bac6d7028932c0923dba7dcf804ff24868626651c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100739018020000"
+kit_version = "1.2.0"
+sha256 = "de7a17ee41ef05971248498d71a0f226e15e49a9ac7954b850c3c9115ab1e7be"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010074F013262000"
+kit_version = "1.1.1"
+sha256 = "c867262b83db158da80af1a49e312ce3dd65852ee24a5e1a7913ad8a49ce953c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010075001CDAA000"
+kit_version = "1.0.0"
+sha256 = "179c794e1fd67f5f62848326b0111f3dddc3d20755eff5647f10b7e072634e3c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010075101EF84000"
+kit_version = "1.0.1"
+sha256 = "5ca762fab5ec21b34cb9caa6acb54bce579d2e19e3b270d6ba50cd3f1bcf37aa"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100755017EE0000"
+kit_version = "1.2.0"
+sha256 = "6c121c9ba0b9f51065763746143947b807aae8586a88eb46b7460eb63e6d1286"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010076801929A000"
+kit_version = "1.0.1"
+sha256 = "b2088c3be54f6d29d0f73bc35142d4dd956395cca4cde8dd05a0d964b98a9840"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010076F0049A2000"
+kit_version = "1.0.1"
+sha256 = "460034198e4d4fa8596f2dbb8cc1d53546d9ea4242fbbd514d189e46fed624d2"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007820196A6000"
+kit_version = "1.0.0"
+sha256 = "128e6bf8e9fe0f5dd53bc203c4a0ed6c8b65cf61d1297559284d005d36ae022b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010079200D330000"
+kit_version = "1.0.1"
+sha256 = "173ff69628d2dee54b6562a0aca62dc5feab65306c4f20f457bd50179f6d7e7f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007960049A0000"
+kit_version = "1.0.1"
+sha256 = "7af6f42f267bc7271770c6c171da5069840380fae11bc5bca376f5b5e5226330"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007A2027548000"
+kit_version = "1.0.2"
+sha256 = "2a4332e764b5e26d218be046861af488288f9f7e11ec1449c11a4c56c144d0ea"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007A3024D10000"
+kit_version = "1.0.1"
+sha256 = "c075efa17646293590d4a064f0a10aa7a13424b52423f0a6dcb72b5ad764894e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007B102141A000"
+kit_version = "1.0.0"
+sha256 = "296fcff0992109216d6b8ee01cf2dd3a3f87cdbb2453dc999e95f2882a7e36e6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007B600D5BC000"
+kit_version = "1.0.0"
+sha256 = "4b50489000e8819964217eec0598bada0a8bb7ecae17786c91236541004e9836"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007BB017812000"
+kit_version = "1.0.0"
+sha256 = "dd1ef456bfdcfeef58b9a7b0f656f7310ba7af132356d88b6ebca0088dcc949d"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007C600EB42000"
+kit_version = "1.0.1"
+sha256 = "0c1eb3e9e334b09531e1f23908bfd90dc10f6e861522ab070fc0fd7b205931f9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007E3006DDA000"
+kit_version = "1.0.2"
+sha256 = "53d26805360aa3c604b061d02d5d07949b22ae2ab8e45ab6a084a9f2abb88d9c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007E301AA90000"
+kit_version = "1.0.0"
+sha256 = "9e5750df583a4ad90ee6c6393db6165a40a5fa9136a7c4984542cd107b340d3c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01007EF00011E000"
+kit_version = "1.3.8"
+sha256 = "871415ec7e6936fc6c7c8f3c93e89f20132e05022ad5a45bfd7aaba5bbad6e65"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100801011C3E000"
+kit_version = "1.0.0"
+sha256 = "25a2a44a76daeca8215e5028c351f21ed58c98f429285f865f9fac4cd000f5fe"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010082400BCC6000"
+kit_version = "1.0.1"
+sha256 = "7c00b34405d58122df083b235d1470c0888b07b9dfa27722cf1c7bc58a10dbd6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010085500130A000"
+kit_version = "1.0.2"
+sha256 = "d7abb7debf01c850cc78783197d742f274ad9a06f8fdec94810acacb8af27c71"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010086A022444000"
+kit_version = "1.0.2"
+sha256 = "09f160dfc4ff76432b1eed81a1e6ae09ed4b7db7b7c95effc07a8ad7e057f971"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010087701B092000"
+kit_version = "1.0.0"
+sha256 = "4dd355090b3b79bc7edf475d4ac9ce2b0ce8226a5bedf33b0d22d6ab541c1856"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010088401495E000"
+kit_version = "1.0.1"
+sha256 = "fe513ec846913e642860a6870343da8e4d60e09198777ed40587ea539df00cbf"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010089701567A000"
+kit_version = "1.0.1"
+sha256 = "f41cf29bc04efb814ac05312206315e24ac1fbba6b816f77f280f8b64518a9cd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010089B00D09C000"
+kit_version = "1.0.0"
+sha256 = "d1af16e90431f8c345e8a79e55ecc641e3aaa8dec73bf5c5ecaab07753e4b2f9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010089B01AB44000"
+kit_version = "1.0.1"
+sha256 = "a1522641aa513b517f632f7bda8f26f76812e5de1b8b0f3fb4869daf6759f7b1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010089C01E9CA000"
+kit_version = "1.0.0"
+sha256 = "d7f8b39a37d5983f94a21eb62a6fa92d5b6fbfe9d96cf19911ed8870631a2d33"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010089D018D18000"
+kit_version = "1.0.1"
+sha256 = "77180c286e0269ab6818cff1ee6be109c196b0fb3fae323b4ad53623603a3039"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008BA02525A000"
+kit_version = "1.0.2"
+sha256 = "d705ca143bb90a6967bc0d42ff49bf2999e1aeb00bbb2fcee6fbdee47881d282"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008BC024FDE000"
+kit_version = "1.1.1"
+sha256 = "19113ad88fee591aee3488129279c68e6237032cf670645f13f4196aa9969b2f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008C0016544000"
+kit_version = "1.1.1"
+sha256 = "65e963294cdfbba13f2879bea97281d67e598362f50a1bf47448830ae2271ddd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008C2019598000"
+kit_version = "1.0.1"
+sha256 = "c3f6e01a4bc350d113014af58494ccaa501127097a7f406c1f1cee915eb818fd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008C8012920000"
+kit_version = "1.0.0"
+sha256 = "ae91d88848e18473c4240c32830e778edbd9bf2098b8c933956a83ca8f83d715"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008CF01BAAC000"
+kit_version = "1.1.3"
+sha256 = "45a352b43ef6e99e329e91f3ea540c2dbf7c848ced28a02e45fcb380da71b4dc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008D7016438000"
+kit_version = "1.0.0"
+sha256 = "d189bedc68787a6b1b4eaae2f074ac0205a672053625620a2d6e668871672c06"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008DB008C2C000"
+kit_version = "1.2.1"
+sha256 = "4f97eccfae79e745690255dd500658598957e466c4a8524f0a2372ef81285cfa"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008DD013200000"
+kit_version = "1.0.3"
+sha256 = "633ca0267b5d2076abcd76577fbc9c69c6e2504e1fa69817fb3dfe48ff2fef59"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008F6008C5E000"
+kit_version = "1.0.4"
+sha256 = "1d77d96f069710202c59b1d6286ac64ca435ae1fbb1094bcb6ec87f88d38b090"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01008FE00E2F6000"
+kit_version = "1.0.1"
+sha256 = "cd28190ca77d6a907088404dc4f9368097ae4fddacd9281690b0b4a7e529f70f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010090C022978001"
+kit_version = "1.0.1"
+sha256 = "0acee373716595fc21a7db7a2a272b323adc54686254b84fb2229e8c5e3ae477"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010090C022978003"
+kit_version = "1.0.1"
+sha256 = "7f8290f8220f12c184d97d64623f04028e57b7390287ea78043b5242cce17910"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010090C022978004"
+kit_version = "1.0.0"
+sha256 = "365f77f0c859c46a44084d683cd3ead1bfc2cfa9b4e1f9c375d9df862b999272"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010092B0091D0000"
+kit_version = "1.0.0"
+sha256 = "aaa46c4869c49f9dbcc8e129667aa5efc24994416132d09a940c5ed31265b8f3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009320084A4000"
+kit_version = "1.0.0"
+sha256 = "30812983188c1bff2c0fb0bb036fb6eb1e104aa6132ce31c7b8e24cde9fab01c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010093801237C000"
+kit_version = "1.3.4"
+sha256 = "154877505a19942d1256bd3a6ec0f2e46931c075175e8f6f47a89afc52a6e188"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010093C0215B4000"
+kit_version = "1.0.1"
+sha256 = "d8c47b26059313d32423a469f2a928afe10d572b25405e4af8921c63fd2354ac"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100965017338000"
+kit_version = "1.0.0"
+sha256 = "c97874c1238869619ee0bc7902d4669ac107230e44022ead7a7cb656f4707393"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009720213B0000"
+kit_version = "1.1.1"
+sha256 = "c4597fe5b2a8932b8d49fc96a0e48a5c0d810a09293335d97ebc911948c632f6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010097F018538000"
+kit_version = "1.1.4"
+sha256 = "c181192e65b90ee36230c05a48ae00e4f8cbfaeea7604d3ac965bfd0cccd7f47"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009970122E4000"
+kit_version = "1.0.0"
+sha256 = "2fa95977842d47131c30f2c07f7a434bbee7885dc7f42f6c94df038cedba2705"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010099A00BC1E000"
+kit_version = "1.1.1"
+sha256 = "9f46420430019cd127a6efa2a7acb2c4ee955396861a50d130f2126aced9faf1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "010099C022B96000"
+kit_version = "1.0.0"
+sha256 = "f426e314c79b393900db5f799c3585603d349d9cc1cdde6b961cc99dc6dec3a9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009B2016104000"
+kit_version = "1.0.1"
+sha256 = "41d8f39bd7fd4cfe92d886f15c76f4c7ba658523cc500a25f8c307ba5c6a7707"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009B50139A8000"
+kit_version = "1.0.1"
+sha256 = "80138ddf166bc5dbb92a73dfe7de3939cd3c9eacd8b9d28bde73b01dbe616540"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009BF0072D4000"
+kit_version = "1.0.1"
+sha256 = "20ee4bae574d92488352d8d2054c5b73c8a917421181288e7184f44145021ce2"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009CC00C97C000"
+kit_version = "1.0.1"
+sha256 = "ce08b0db15dc41a376f339deb7016b158b2c688e609316a3c70362557b2b8a8c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "01009D901BC56000"
+kit_version = "1.0.1"
+sha256 = "6f1363620bffb3d5959419fb6804518bd511470760e9b9d5e7bc658ce3fcf079"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A00019DE0000"
+kit_version = "1.0.1"
+sha256 = "e3d54e9c5c0c9aa6f1b305710a1e408f39b2ce4a9c07d0d0bb19e02aa65973a7"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A0902789A000"
+kit_version = "1.0.0"
+sha256 = "6dbbea3505d6da9eadba7a22794e5846c0626f0f8f6b2a9a4872788f90c74df1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A0F00DA68000"
+kit_version = "1.1.3"
+sha256 = "13497542e6f7073c293e7926a4af6e02762e8b01d79b0e7349ae3c8b60f2f505"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A250097F0000"
+kit_version = "1.1.0"
+sha256 = "eb12dc9f992696bdf3e0155d8d20ee242f959c563f7225a1a19649f4b31e01c5"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A3501946E000"
+kit_version = "1.0.1"
+sha256 = "1b657dfd38d35d041923b7ac36d98480932db133a7a1d16270a57c7e7515d7ea"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A3900C3E2000"
+kit_version = "1.0.0"
+sha256 = "c17c65f47e4baec44864faa025ae5b8cb82e329b855e33532a44e1eb1841c174"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A3D008C5C000"
+kit_version = "1.1.2"
+sha256 = "d08a2e93690f6e750d1a7c21730cbd8edb25b70771b513dcd39aa2bfe2ad1ad8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A5C00D162000"
+kit_version = "1.0.0"
+sha256 = "8245a1470325c02b5eb8f7aa61ac042e2486df5ea15145f349d30d09ddb9b706"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A6301214E000"
+kit_version = "1.2.3"
+sha256 = "f493c712b2eaeba6942abfaab6505aa17aaf83f0306ead7dbe9750851d82e36e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A77018EA0000"
+kit_version = "1.0.0"
+sha256 = "989f07030b99f0418651085d94bce5e7bd8f20dcfce8b9880d3961b5b6ba7c06"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A7C01B792000"
+kit_version = "1.2.0"
+sha256 = "e317d588bb9b5942c7bf40422c8227d1e0df745ba1eed6f263dcdf26d093afda"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A83022A22000"
+kit_version = "1.0.0"
+sha256 = "2a9120a374a31397403a6030397d8ed7dd5ee638d464dae67ab126761c13fdcd"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100A9D01C446000"
+kit_version = "1.0.1"
+sha256 = "2c63bce254aa49b005f979ae196d94b4a45f596b1743c8d25d390bf737be70cb"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100AA400A238000"
+kit_version = "1.0.0"
+sha256 = "7e32471d3d4eb9a16106ed94d554cef9ea10b6304e7fecc87327d481caf8c06f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ABD01785C000"
+kit_version = "1.0.0"
+sha256 = "a738920bcc830d3eba7a2a5597bf623f81df73654d6a1ad8f962a260d7e4bc3b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ABF008968000"
+kit_version = "1.2.2"
+sha256 = "6bfc4826d67cd71c9d12748dfac50e2ba93bd12d1cf886a685da66b68c1f6c4d"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100AC30133EC000"
+kit_version = "1.0.1"
+sha256 = "01f811b58b56c945882edc6c113611a67f3b0544027005c2b10c6e2fbff1d974"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ACD0163D0000"
+kit_version = "1.0.3"
+sha256 = "ba6f0d470a79bc7b2982f9a899d72a28c7eed8b9976b84e986e1542e55637969"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100AD80208A8000"
+kit_version = "1.1.3"
+sha256 = "503934169127818f0b66081d081603f8c2f14d98ea08691bacfbff82bf00f2a3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100AE00096EA000"
+kit_version = "1.0.0"
+sha256 = "a47765902a79af6344a3a306031106492e119592a0fd089195e5dceec2d5207a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B04011742000"
+kit_version = "1.0.1"
+sha256 = "d375b5108bc22938a4997094e60194f4152da9ba81b05f7f181f26f45a8ad69c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B0500FE4E000"
+kit_version = "1.0.0"
+sha256 = "17d9d3e6798a95c334bc2b9d55c5d72a6e7d872e85acde1064dcef2406378b85"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B0C0086B0000"
+kit_version = "1.1.1"
+sha256 = "7c57fc0d0b0389deca349f074840d622be44d64e7fa08137a19aace9503fc74a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B1A00D8CE000"
+kit_version = "1.0.0"
+sha256 = "eea0045c58632da380b217634cfa224b7be2e2cb434750de717e59adec8e12e2"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B1F023E08000"
+kit_version = "1.0.0"
+sha256 = "ebefddb1198d60840591502c1adfe3f0098ebb02f2e48a1ce8a63c90f018de7b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B36008F90000"
+kit_version = "1.0.1"
+sha256 = "fec8f6f781e2381e63c7fb56d6dbb355095403d2765c3723c2988dbf0ef5ec40"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B63016916000"
+kit_version = "1.1.3"
+sha256 = "e364c5baae8231c7bd26b4bfeb89822fad3508ffc6507f73e12e35740654935a"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B7C00933A000"
+kit_version = "1.0.0"
+sha256 = "824cde7119c90d4134d75d8247b1bb0738a9f301959bd9d5255547c6404d9f26"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B8A026F14000"
+kit_version = "1.0.2"
+sha256 = "a2aa622272f48ab713eb47a1aa2dbee1ff03745f2e8355c4f38f39e9a443ee6c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B8E016F76000"
+kit_version = "1.0.5"
+sha256 = "4d3965fae7bca652b49c6a0b14776bc1e639b3fc39bad2b41561b9e8a59bef50"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B98019068000"
+kit_version = "1.0.1"
+sha256 = "4f3dabc8691c25f3639d283d8b766146c3e1ad5cc1b6b77aca14a378668b8b0c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100B99019412000"
+kit_version = "1.0.0"
+sha256 = "d4c3eac1760c731e789ba8196d248fa694db7ea3e576df560390787e3075819b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BA0003EEA000"
+kit_version = "1.0.1"
+sha256 = "6eda8a06b52bb0e766058557e3debe85e3520a8fc8609167cfa424975eb1e836"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BA4026E94000"
+kit_version = "1.2.0"
+sha256 = "1e3f6aed800b70ebaa43d7782f3ada9695674752b000edd78d03bf2e94e77922"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BAC01E57E000"
+kit_version = "1.0.0"
+sha256 = "1dddf28cefce7539ed37a4351371997f97c1aa99a7d14fc2df03c918849eb931"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BB8017F24000"
+kit_version = "1.0.0"
+sha256 = "08c853b747649050601b986351efbac183133028788f89d15e1a1ed18ac403b3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BC0018138000"
+kit_version = "1.0.1"
+sha256 = "878cc1214db748abe5f7163a26f45270779b41d05854ce03b56d13cf79d75922"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BC300CB48000"
+kit_version = "1.0.0"
+sha256 = "91d96615f222f7ed6809cc70eb99d9000dd3669dc02ec0d48a27ff6c643c52fb"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BC60099FE000"
+kit_version = "1.0.0"
+sha256 = "694e7e74c133cdd96f9f72dc8048c98ef6f35f2c4a20ee8377d1e7501ff214f4"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BD400DC52000"
+kit_version = "1.0.0"
+sha256 = "94a5870232cad856b0fb6eb57257ef8aeda3c4306dddc623d846558b174f7383"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BDE00862A000"
+kit_version = "1.0.0"
+sha256 = "9d46c3f620cb157e96f9bcaf28ddeccf713f3a3577d028641bcf3b8346952bb8"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BDF0197C8000"
+kit_version = "1.0.1"
+sha256 = "4897248079d0c9f684db37835b103bedccfe69911606933b1a48b80d2f1bab79"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BE7013E06000"
+kit_version = "1.0.0"
+sha256 = "5856026c138e4659833062b873315832f20afc38a1f36b0809e8c6aaf2589f34"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100BF00112C0000"
+kit_version = "1.0.0"
+sha256 = "c468f6529d11d19c729f24be19e635808af3c0fa9d5ff18665bc1960ab447da7"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C1F0051B6000"
+kit_version = "1.0.0"
+sha256 = "a39254065befd40dc2d534517e48385ac79d6bb2dafc91a7f421dd4889c14393"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C250115DC000"
+kit_version = "1.0.1"
+sha256 = "59b7cdf06e2dae76566846b39858872ac3254159f97f0e6fbe068579a86e70a0"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C2901153C000"
+kit_version = "1.1.3"
+sha256 = "35ca55a61852aa852fcb412642e2d3087f8251b00907f5cee4a5073e14d5db8c"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C2A01A730000"
+kit_version = "1.0.0"
+sha256 = "9ed33282300d94eaa261558559a81b9dd1eb297c35d7191dd2363c77cec8c158"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C49025D3E000"
+kit_version = "1.5.0"
+sha256 = "7431b7c068be6b9d0e0d3dc19ab38bfb1ed30946ae74656d5805eca6e29d157e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C5000F294000"
+kit_version = "1.0.1"
+sha256 = "1b091046421afcf390312d601c182daebe38d63a4b2f0289136199858da866b9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C510166F0000"
+kit_version = "1.1.3"
+sha256 = "f7eab4b259da1fd5d41f912ed8701d63c184b2b2bb9dab2188b2de3d28a9ebcc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C8E01DD16000"
+kit_version = "1.0.1"
+sha256 = "66b70771dbe6f60222bdfc59d72d9b149b766f20b4c055200e93f20b7fbfc220"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C9302832C000"
+kit_version = "1.0.1"
+sha256 = "c5254cbbab3bda03e7cf4285cacf95db0993e6a53f19c8d4a41970484e9365ee"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C9600A88E000"
+kit_version = "1.0.1"
+sha256 = "f661c206d8d9fb8ce164afdaa835cd0a8b6f93c21164f167e421a2b2ec8c3e79"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100C99024EDE000"
+kit_version = "1.0.2"
+sha256 = "1fc49d4b67fbee8955752fce1ea946cfd110e6e00b1358cd13966c43dfcce7af"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CA9002322000"
+kit_version = "1.0.0"
+sha256 = "fa31ec136f204bc687c7ec85ffef439675f1723b9e6d4c8dca3c7d783420ee07"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CAC01C2E4000"
+kit_version = "1.0.1"
+sha256 = "15a474fd7ab91b46f5483fd009c3fd1a240bf414ac31fc4d183b817af3f56d61"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CBF022E18000"
+kit_version = "1.2.1"
+sha256 = "ad92f9004b7d54449ddc858c52cc0052a61d34efffb5f92ca3a6db4232c0e181"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CC80140F8000"
+kit_version = "1.0.1"
+sha256 = "32a5dbe48417bd5352ced713964542f45251b7743f29e3906773c49b9bdbb8ab"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CD801CE5E000"
+kit_version = "1.0.0"
+sha256 = "5db579d935744e89b073e2b021e955132bacd23006f8962b1b9a2d32b11a3551"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CE4010AAC000"
+kit_version = "1.0.0"
+sha256 = "84bd27fb0671b8f7ac80c547ae9089b54f30a453d33309685d771945c8d50319"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100CF401A98E000"
+kit_version = "1.0.0"
+sha256 = "5f68918248c6c952bdc2fe23bc8692ced989012cc02e1b7cfabe78a9b55d7631"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D0E00E51E001"
+kit_version = "1.0.0"
+sha256 = "ad25f7cfd33bfb688666a00c0f5757250c3d935f72d0abdc95c54667225550bc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D0E00E51E002"
+kit_version = "1.0.0"
+sha256 = "c24a725bbeb23a62c94bc4f037643671e094c41104bd0106ce909ffb292965ea"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D1B006744000"
+kit_version = "1.0.1"
+sha256 = "2bf66c615fd1d66d8f3e2591b0f608ee6a6eb37559094729a80729c29cf83d55"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D2D009028000"
+kit_version = "1.0.1"
+sha256 = "81af3ebfb4bbc9ee49bd25a7f10746cf2b6ed3879ba833b638c7e5e63dd61f9f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D2D0190A4000"
+kit_version = "1.1.1"
+sha256 = "fc0cc8abe0089b452d4142f57340c64df72b8fe76fb2d6ebd0d3220fdbf07c65"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D560102C8000"
+kit_version = "1.0.0"
+sha256 = "b927b3998d40b8fb987309c95ace2a9dc3f0fc9387fadc716e37498bbc592e32"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D5B026844000"
+kit_version = "1.0.0"
+sha256 = "d7af08bd874c329425c4d9c36bd728d8a960fe0d171aa3b8f4f221f0cb4d8b1d"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D7000C2C6000"
+kit_version = "1.0.1"
+sha256 = "f3e727467579654b678956c0682cc0f52fe50afb51baa5f69a59ef8053dd7054"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D7C01F254000"
+kit_version = "1.0.0"
+sha256 = "840f5e8c764da2059c2387aa15066c1b3695f6a4bc2efd1c31b5ee55f72cdfd9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D9601A994000"
+kit_version = "1.0.1"
+sha256 = "6c1ad20106d6b1e93b70158269bb7682ea5c9de5bb982317a73de442e621bcfc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100D9F01D474000"
+kit_version = "1.0.0"
+sha256 = "c9c3c8776462d65b164a4a43b1b8abc704e0db5173cbda98c0b9cd9021a7e10f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DA801624E000"
+kit_version = "1.0.1"
+sha256 = "f0a82667d17daa5b6151b4b274c4f3dbc2d7ec0d47d7ed5ae775751a62c4ed0f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DAE01E4C8000"
+kit_version = "1.0.3"
+sha256 = "2a1d411738344b1b7497f2de2384a2792eed489e3875c79dca4e6babdc2c1103"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DBF01000A000"
+kit_version = "1.0.1"
+sha256 = "c30166e63a4d86b942703f26dcc4091a66bc7804e06ea1cd898090104f07d974"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DCA0064A6000"
+kit_version = "1.1.8"
+sha256 = "7510e82d21a6af5194f9c48a3ff08f6585ad007e354876bd818edd561da2cca4"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DCD01F306000"
+kit_version = "1.0.1"
+sha256 = "ca054f9ba511be6796e64f4d1447a2d9732abd955004ec63e6ce02e056080916"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100DE501433A000"
+kit_version = "1.0.2"
+sha256 = "ef8482b19ba8fe93f67449cb09ea82664687ea14446b5bc5ecf1c921d3cd0d11"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E21011446000"
+kit_version = "1.1.1"
+sha256 = "bf5e43624a992b17a16a7827c365c11ce06e273ecce8bbe58ad03854986da6ca"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E44016C22000"
+kit_version = "1.0.0"
+sha256 = "638f06c064e78e2101e83e54812460d78f8165ad965daf097db193bd78f24a63"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E65002BB8000"
+kit_version = "1.0.0"
+sha256 = "6844d5c4844dce8659fdcccac0b2348777a1572ce92d884bd430884c761afe33"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E870163CA000"
+kit_version = "1.0.0"
+sha256 = "708dabbe430ea8e713d4b6e3e79d095578d9874acbdcb97be75d859e27b242a1"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E8B028B54000"
+kit_version = "1.0.0"
+sha256 = "729ddd68c3e890c125196868d1b7cb2652d869c4647066e9f7aac45f731a7155"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100E95004038000"
+kit_version = "1.1.0"
+sha256 = "a93a1e1e7b1d9959db6215d08711559e122b2baf6e233af8441d09f9be4bf3a7"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100EAE010560000"
+kit_version = "1.0.2"
+sha256 = "718c81b6ad9fff8128db5943849e7641722d3b9d2a15d826dfb1d3d8fdf5d1cc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100EB100AB42000"
+kit_version = "1.0.3"
+sha256 = "1da89fea5f8998c853ac4a018e275488555df6ed878221319ae4a51b65f04cb3"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100EC9010258000"
+kit_version = "1.0.0"
+sha256 = "f1a2d9d32f708eb56a15188a0236e110a0396bee5cbb57b8804ff1b2b5f55569"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ECB027316000"
+kit_version = "1.0.0"
+sha256 = "d7c580be4905159dbed593afe10c7987e7aebb7be2b8b3d355a427a9f25301fc"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ECD018EBE000"
+kit_version = "1.0.1"
+sha256 = "37d5b1f73165769d5fb50d8cbf9050577b1567de11976826272f36b584bb2d28"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100ED400EEC2000"
+kit_version = "1.0.1"
+sha256 = "6205e678a9a36497133f120d034e8417d1734357b8e7d84838e5ac7524b12d89"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F2C0115B6000"
+kit_version = "1.1.5"
+sha256 = "e49ae799807e03de305520b263c2863ce004f921f0efa99be61c3a23ac29f7ba"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F3400332C000"
+kit_version = "1.0.0"
+sha256 = "9dd0aee9ec8e53bd427f1d980ee746367080bfb8c366f68c53bc993b5fc8f5e9"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F43008C44000"
+kit_version = "1.1.4"
+sha256 = "b5a3f6c06fe107c99dda40e266579fa187f6b1d62b3f3d8ab3616ecf0a69c6a2"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F4300BF2C000"
+kit_version = "1.0.1"
+sha256 = "ea1f98b80914dd56507e4c385ca60a625b6a5aade5b534b0f794244952569dae"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F5D01DA3A000"
+kit_version = "1.0.0"
+sha256 = "411e8bb672ea8a847df06803f8199333df9aac82ceb1a3352f44f9f42b75c3fe"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F6701FED4000"
+kit_version = "1.0.1"
+sha256 = "0afb36b0820be5d108fef5956cff8e5efd847e8106a18c1b0c4c92385d31f176"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F7E00C70E000"
+kit_version = "1.1.4"
+sha256 = "22da1ce1b1bfdb72c64de264b69882c03dd9c763402e6533c6209430c07f692b"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F8D01A06E000"
+kit_version = "1.0.1"
+sha256 = "dea0dffdbf6716cb7b4c6a49ec44db2653e182dd47856643417c56dc3896cd4e"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F9D023176000"
+kit_version = "1.0.1"
+sha256 = "6f5f0b56176114a6107838cd143c846d414c8b6a990193865df4b2e3742d2529"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100F9F00C696000"
+kit_version = "1.1.2"
+sha256 = "ce972ecf0d0b17dfcb250fe1827f4c4cc94585d24e0dc16e2a5fc0e16faaa19f"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100FD8022DAA000"
+kit_version = "1.0.0"
+sha256 = "aac3d32b692331905955d90fb08a663fe740601438d21ae59ac7fadd62f44bc6"
+min_core_abi = 2
+
+[[kits]]
+title_id = "0100FF500E34A000"
+kit_version = "1.1.4"
+sha256 = "77b131c60f0993230e2343055d90d4aba5f92200496e351940be1d0e9e45ef30"
+min_core_abi = 2
