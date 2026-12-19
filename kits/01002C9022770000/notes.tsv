@@ -1,4 +1,8 @@
 # kit notes	format 1
+version	1.2.2	2026-12-19	0.2.2
+new	Choose Graphics or Performance. Graphics is sharper, Performance is smoother.	tapionallanaire
+new	Faster on an Adreno 650 with TurnipZ: 30 frames shown instead of 24 in Rolent, or 46 to 50 with Performance.	tapionallanaire
+new	3D scene size and Sharper ground in Game options.	tapionallanaire
 version	1.1.7	2026-12-19	0.2.2
 new	Hold 60 fps when hot: the 3D scene gets smaller when the GPU falls behind. On by default on an Adreno 750.	tapionallanaire
 version	1.1.1	2026-12-07	0.2.0	f9e0291ea509ed55a02ae16a0ec5e44f66795e22fd957d2ae065a722b21ebb9a
