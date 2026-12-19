@@ -1,4 +1,10 @@
 # kit notes	format 1
+version	1.2.2	2026-12-19	0.2.2
+fixed	No more freezes of up to 0.65 seconds that came more often the longer you played. The game takes 350 to 500 MB more memory at first.	tapionallanaire
+version	1.2.1	2026-12-19	0.2.2
+new	About 58 fps instead of 41 at the Resistance Camp on an Adreno 740 with Turnip 27.0.0-R2, Gen8 V39 or Gen8 V41: two settings are on there by themselves. On other phones they are off, and you can try them in Game options.	tapionallanaire
+version	1.1.0	2026-12-19	0.2.2
+new	Three settings to try when the game runs slow or colours flicker, all off at first: Skip unchanged textures, No shader preambles, Colour flicker fix.	tapionallanaire
 version	1.0.5	2026-12-07	0.2.0	a2e479180cfe5cad96b19d0c6a53d2b7c407e54125b91a9d55851ff319f5a594
 changed	Large memory joins now follow how much memory the phone has free, for every game, so this kit no longer sets its own limit. Missing textures and the black box stay fixed.	igawa6
 version	1.0.4	2026-12-07	0.2.0
