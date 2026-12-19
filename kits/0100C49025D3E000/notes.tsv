@@ -1,4 +1,9 @@
 # kit notes	format 1
+version	1.6.1	2026-12-19	0.2.2
+fixed	No more blue blocks at Kick Off, and matches keep their right colours.	tapionallanaire
+version	1.6.0	2026-12-19	0.2.2
+game	Builds update 1.8e.50bc too.	tapionallanaire
+shaders	All of the shaders of update 1.8f.2caf are built, eight were left out.	tapionallanaire
 version	1.5.0	2026-12-08	0.2.0	27cfbf4f44491892db22fc37287fbe48b9eb4c534f642a67511573da02e4eb92
 game	Builds update 1.8f.2caf too, at 60 fps.	igawa6,intermission88	1943,1943,2228,1920,1920,1865
 version	1.4.0	2026-12-01	0.1.10	12a1c7557b2334b828b3f08338d0773a256c1f7efc48034f1bc6e0ed966cecab
