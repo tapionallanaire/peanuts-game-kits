@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.7.1	2026-12-20	0.2.2
+fixed	Kits and grass no longer flash for a frame during matches. On by default with TurnipZ.	tapionallanaire
 version	1.7.0	2026-12-20	0.2.2
 new	Smoother matches: every frame now reaches the screen, and the GPU has less to do. On by default with TurnipZ.	tapionallanaire
 version	1.6.1	2026-12-19	0.2.2
