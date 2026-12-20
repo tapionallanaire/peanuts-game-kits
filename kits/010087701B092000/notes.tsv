@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2026-12-20	0.2.2
+fixed	Use 39-bit address space, baseline 2, depth_mode zero, and Turnip recommendation on Adreno 740 stock driver.	ARXD3ck4rd	3241
+version	1.0.0	2026-12-18	0.2.2
+about	Initial signed kit.

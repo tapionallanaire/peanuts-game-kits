@@ -1,0 +1,6 @@
+# kit notes	format 1
+version	1.1.0	2026-12-20	0.2.2
+new	Native 60 fps option for 2.0.0 and 1.0.x builds.	Filip722	1461
+fixed	Disable push_desc_qcom_old and recommend Turnip on older Qualcomm drivers.	Kyle0Long	1729
+version	1.0.0	2026-12-18	0.2.2
+about	Initial signed kit.

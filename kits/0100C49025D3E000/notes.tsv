@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.8.1	2026-12-20	0.2.2
+shaders	Add two dual-source pixel shaders (bb5a9abd45b6e603, c2f500667f0b764c) to dual_want.tsv.	PedrinSEP	3421
 version	1.8.0	2026-12-20	0.2.2
 new	Game option Empty stands: no crowd, for a higher frame rate. Off by default.	tapionallanaire
 version	1.7.1	2026-12-20	0.2.2

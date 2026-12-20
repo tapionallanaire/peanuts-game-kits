@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.3.0	2026-12-20	0.2.2
+game	Builds update 1.0.6 (v393216) with frame rate and Display Fill rows.	GeigeeTech	3476
 version	1.2.1	2026-12-07	0.2.0	98607567daa35d01ae662bdf1290368d231c4ffe0691575ebe3d5bc3dd1f0e32
 changed	Particle effects that pick their textures while the game runs now load through the app's own check for every game, so this kit no longer turns them on. Effects look the same.	igawa6	2057
 version	1.2.0	2026-11-21	0.1.6	9156c6878bcf38e970dd7de3f77e48b02b220782b6668a7005206a6b4675d9a6

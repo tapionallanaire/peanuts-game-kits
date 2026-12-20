@@ -1,0 +1,5 @@
+# kit notes	format 1
+version	1.0.1	2026-12-20	0.2.2
+new	Frame rate limit options (30, 60, 120 fps) for Android GL.	stiben7	3154
+version	1.0.0	2026-12-18	0.2.2
+about	Initial signed kit.
