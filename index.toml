@@ -757,6 +757,18 @@ sha256 = "754aa8d2f52735faf046a68b6663f4e208ada2b3d436d38de91151bdf862e5af"
 min_core_abi = 3
 
 [[kits]]
+title_id = "010049900F546000"
+kit_version = "1.0.0"
+sha256 = "39152116f39f1ea17b740ce3aec123d37e64898ee91721b485ed65d8a82e7ff2"
+min_core_abi = 3
+
+[[kits]]
+title_id = "010049900F546002"
+kit_version = "1.0.0"
+sha256 = "b88329e5ea569179f555eaa70ad5e9bee9c88726b0052c98add158d488e3eda5"
+min_core_abi = 3
+
+[[kits]]
 title_id = "01004A4010FEA000"
 kit_version = "1.0.3"
 sha256 = "91e2b398ad3fdad5f0508c1ff8761c15d8dc79be2550f23169958c5bec37b8cf"
@@ -2428,6 +2440,12 @@ min_core_abi = 2
 title_id = "0100D810170D0000"
 kit_version = "1.0.0"
 sha256 = "43cb5d09f9e62f12d76a1eefcb9c683ad265ec076462860c9f003f91030722c3"
+min_core_abi = 3
+
+[[kits]]
+title_id = "0100D830204E0000"
+kit_version = "1.0.0"
+sha256 = "d0c2b79376494b399a291351179853a86cf94b378abcfc1cfc1e67d5206c9135"
 min_core_abi = 3
 
 [[kits]]
