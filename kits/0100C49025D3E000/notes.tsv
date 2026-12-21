@@ -1,4 +1,9 @@
 # kit notes	format 1
+version	1.8.3	2026-12-21	0.2.2
+game	Game option Empty stands works on update 1.8f.2caf (v655360) too.	tapionallanaire
+new	Game option 70% resolution: lower resolution for cooler temperatures and a higher frame rate. Off by default.	tapionallanaire
+version	1.8.2	2026-12-20	0.2.2
+changed	Less work for the processor during matches.	tapionallanaire
 version	1.8.1	2026-12-20	0.2.2
 shaders	Add two dual-source pixel shaders (bb5a9abd45b6e603, c2f500667f0b764c) to dual_want.tsv.	PedrinSEP	3421
 version	1.8.0	2026-12-20	0.2.2
