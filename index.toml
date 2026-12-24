@@ -2305,6 +2305,12 @@ sha256 = "32a5dbe48417bd5352ced713964542f45251b7743f29e3906773c49b9bdbb8ab"
 min_core_abi = 2
 
 [[kits]]
+title_id = "0100CD3010AE2000"
+kit_version = "1.0.0"
+sha256 = "06d414597e5a60cef241b9f2737574d826fd94acb56025d8f8f7dd43df2b3ff2"
+min_core_abi = 3
+
+[[kits]]
 title_id = "0100CD801CE5E000"
 kit_version = "1.0.0"
 sha256 = "5db579d935744e89b073e2b021e955132bacd23006f8962b1b9a2d32b11a3551"
