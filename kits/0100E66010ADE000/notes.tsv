@@ -1,3 +1,5 @@
 # kit notes	format 1
+version	1.1.0	2026-12-24	0.2.3
+fixed	The game reads its own shader files now, night vision keeps its picture, the 3D picture no longer goes black for a frame, and distant mountains are no longer black. The game starts in handheld mode, which holds 30 fps in its heaviest scenes; docked can be picked in the settings.
 version	1.0.0	2026-12-20	0.2.2
 new	Crysis Remastered (1.8.0). Ported from upstream PR #2160.	Shape6253	2160
