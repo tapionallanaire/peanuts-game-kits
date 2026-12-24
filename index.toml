@@ -889,6 +889,12 @@ sha256 = "6c6d2ba929df0bd5bc686673b5f4a28de45d6e4c19bf5fe1b3f0e8a2e7789320"
 min_core_abi = 2
 
 [[kits]]
+title_id = "0100582010AE0000"
+kit_version = "1.0.0"
+sha256 = "011448d0a253a4d90965cc11a420831b287d539532d5290a6af8f8bbe1b11396"
+min_core_abi = 3
+
+[[kits]]
 title_id = "0100599012F08000"
 kit_version = "1.0.0"
 sha256 = "39c8242f1dfd12d0577461790f9dbd0022dbebde34f66da127e05e2252542a41"
