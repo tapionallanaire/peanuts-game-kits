@@ -1,4 +1,8 @@
 # kit notes	format 1
+version	1.2.2	2026-12-25	0.2.3
+fixed	The game held 30 fps on average, but some frames stayed on screen too long or too short. Every frame now stays up for the same time.
+version	1.2.1	2026-12-25	0.2.3
+fixed	Looking through the binoculars could drop the game to about 26 fps, because it stopped hiding what is behind rocks and hills. It now waits for that answer.
 version	1.2.0	2026-12-24	0.2.3
 fixed	A dialogue could stop for good after any line, so the suit stayed in "MALFUNCTION" on the first beach and the next objective never came. Dialogues now always play to the end.
 version	1.1.0	2026-12-24	0.2.3
