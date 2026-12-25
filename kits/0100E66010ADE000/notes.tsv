@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.2.4	2026-12-26	0.2.3
+fixed	The picture could stand still for up to 0.7 seconds as a level opened, and for a moment in play, while the game waited for its own sound engine. Those stops are shorter now, 0.25 seconds at most.
 version	1.2.3	2026-12-25	0.2.3
 fixed	A level no longer stays on its loading screen for good when the storage is fast (seen in "Recovery").
 version	1.2.2	2026-12-25	0.2.3
