@@ -1,4 +1,6 @@
 # kit notes	format 1
+version	1.0.3	2026-12-26	0.2.3
+fixed	The game could stop for a moment (up to 0.16 seconds) in play, and for longer while starting a level. It no longer waits for its own sound engine, and its threads hand work to each other faster.
 version	1.0.2	2026-12-25	0.2.3
 fixed	The game held 30 fps on average, but some frames stayed on screen too long or too short. Every frame now stays up for the same time.
 version	1.0.1	2026-12-24	0.2.3
