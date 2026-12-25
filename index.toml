@@ -2306,8 +2306,8 @@ min_core_abi = 2
 
 [[kits]]
 title_id = "0100CD3010AE2000"
-kit_version = "1.0.2"
-sha256 = "cfddfd6b919e16891095a046e805469b64a471418a37c4217dc7ff0127c16bcf"
+kit_version = "1.0.3"
+sha256 = "4eb5af268811b549e8ed553f56ae88bf28ec0de679bfe638baabda46b12cf835"
 min_core_abi = 3
 
 [[kits]]
